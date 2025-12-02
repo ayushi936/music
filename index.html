@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>The Neon Echo — Band</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:0;color:#111;background:#f7f7f7}
+    header{background:#111;color:#fff;padding:24px 16px;text-align:center}
+    nav{display:flex;gap:12px;justify-content:center;padding:12px}
+    section{padding:18px 16px;max-width:1000px;margin:0 auto}
+    .player, .tour, .store, .gallery{background:#fff;border-radius:10px;padding:16px;margin:12px 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+    .flex{display:flex;gap:12px;flex-wrap:wrap}
+    .card{flex:1 1 200px;border:1px solid #eee;padding:12px;border-radius:8px}
+    .muted{color:#666;font-size:0.9rem}
+    footer{text-align:center;padding:18px;color:#666}
+    img{max-width:100%;height:auto;border-radius:6px}
+    iframe{width:100%;height:200px;border:0;border-radius:6px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1 style="margin:0">The Neon Echo</h1>
+    <p class="muted" style="margin:6px 0 0">Alt‑indie • electronic • live energy</p>
+  </header>
+  <nav>
+    <a href="#music">Music</a>
+    <a href="#tour">Tour</a>
+    <a href="#store">Merch</a>
+    <a href="#gallery">Gallery</a>
+  </nav>
+
+  <section id="music" class="player">
+    <h2>Listen</h2>
+    <p class="muted">Latest single — "City Lights"</p>
+    <!-- Simple HTML audio player -->
+    <audio controls style="width:100%;display:block;margin:12px 0">
+      <source src="audio/city-lights.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+    <!-- Optional embedded video (live performance) -->
+    <div style="margin-top:8px">
+      <h3 style="margin:8px 0 6px">Live — Rooftop Session</h3>
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Live performance" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section id="tour" class="tour">
+    <h2>Tour Dates</h2>
+    <ul style="padding-left:1.2rem">
+      <li><strong>Dec 12, 2025</strong> — The Blue Room, Mumbai</li>
+      <li><strong>Dec 19, 2025</strong> — Indigo Hall, Bengaluru</li>
+      <li><strong>Jan 08, 2026</strong> — Loft Stage, Delhi</li>
+    </ul>
+    <p class="muted">Tickets: available via venue box office or links on each show's page.</p>
+  </section>
+
+  <section id="store" class="store">
+    <h2>Merch Store (sample)</h2>
+    <div class="flex">
+      <div class="card">
+        <h4>Tee — Logo</h4>
+        <p class="muted">Cotton tee • S–XL • ₹899</p>
+        <p><a href="#">Buy — Add to cart</a></p>
+      </div>
+      <div class="card">
+        <h4>Vinyl — EP</h4>
+        <p class="muted">Limited press • Includes download card • ₹1,499</p>
+        <p><a href="#">Buy — Add to cart</a></p>
+      </div>
+      <div class="card">
+        <h4>Poster — Tour</h4>
+        <p class="muted">A2 glossy • Signed (limited)</p>
+        <p><a href="#">Buy — Add to cart</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <h2>Photos & Videos</h2>
+    <div class="flex">
+      <div style="flex:1 1 300px"><img src="images/band-1.jpg" alt="Band live"></div>
+      <div style="flex:1 1 300px"><img src="images/band-2.jpg" alt="On stage"></div>
+      <div style="flex:1 1 300px"><img src="images/band-3.jpg" alt="Backstage"></div>
+    </div>
+    <p style="margin-top:10px" class="muted">Video: recent set — <a href="#">Watch on YouTube</a></p>
+  </section>
+
+  <footer>
+    <p>Follow us: Instagram • Twitter • Facebook — <span class="muted">the.neon.echo</span></p>
+    <p class="muted">© The Neon Echo</p>
+  </footer>
+</body>
+</html>
